@@ -57,8 +57,8 @@ I would like to improve this project further by adding features such as:
 - Battery-powered operation.
 - More accurate altitude calibration.
 
-## Notes for the viewer-
-I have an easyeda schematic in this repository, but note that I did not connect the tft display there, because the display I am using is an arduino shield, so it directly gets connected(attached) with the arduino board.....
+## Notes for the viewer
+I have an easyeda schematic in this repository and it has all the connections.
 
 ## Project Purpose
 
