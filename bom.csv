@@ -1,6 +1,7 @@
 
-Part,Quantity,Unit Price,Total,Vendor,Description
-Arduino Mega,1,13.50,13.50,Robu,It is the main microcontroller.
-TFT Display Shield,1,12.50,12.50,Robu,The output will be shown on this display.
-DHT11,1,1.00,1.00,Robu,It measures the temperature.
-BMP180,1,1.00,1.00,Robu,It measures the altitude.
+Part,Quantity,Unit Price (USD),Total Price (USD),Vendor,Description,Product Link
+Arduino Mega,1,13.50,13.50,Robu.in,Main microcontroller,https://robu.in/product/arduino-mega-2560-board-with-compatible-usb-cable/
+TFT Display Shield,1,12.50,12.50,Robu.in,Output display,https://robu.in/product/35-inch-ili9486-tft-touch-shield-lcd-module-480x320-for-arduino-uno-red-board/
+DHT11,1,1.00,1.00,Robu.in,Temperature and humidity sensor,https://robu.in/product/dht11-temperature-and-humidity-sensor-module-with-led/
+BMP180,1,1.00,1.00,Robu.in,Digital barometric pressure sensor module,https://robu.in/product/bmp180-digital-barometric-pressure-sensor-module/
+
